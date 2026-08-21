@@ -7,5 +7,9 @@ print("Data :", df.head()) #returns rows specified in paranthesis, default value
 
 total_income=df["Credit"].sum()
 total_expense=df["Debit"].sum()
-print(total_income)
-print(total_expense)
+savings=total_income-total_expense
+print("\nFinancial Summary")
+print("-----------------------")
+print("Total income :",total_income)
+print("Total Expenses : ",total_expense)
+print("Savings :",savings)
